@@ -1,0 +1,6 @@
+{
+  "name": "KaamMitra AI Guide",
+  "description": "Voice-first multilingual factory worker companion for safety training, salary & payslip clarity, adaptive teach-back comprehension, and emergency aid.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
